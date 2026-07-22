@@ -65,58 +65,89 @@
   <p class="note">Draft prepared by the Evenload team. Have it checked by a lawyer before you publish it, especially the blanks marked in square brackets.</p>
 
   <h2>1. Who we are</h2>
-  <p>Evenload ("we", "us", "our") is a fitness tracking application. For questions about this policy, contact us at: [CONTACT EMAIL]</p>
+  <p>Evenload is a personal fitness app run by [COMPANY LEGAL NAME] ("we", "us", "our"). We decide how and why your personal data is used, which under EU law makes us the data controller.</p>
+  <p>We have not appointed a Data Protection Officer, because the size and nature of what we do does not require one. If you have any question about your data, write to us at [CONTACT EMAIL] and a real person will answer.</p>
 
-  <h2>2. What data we collect</h2>
-  <p>When you use Evenload, we collect:</p>
+  <h2>2. What this policy covers</h2>
+  <p>This policy explains what personal data Evenload collects, why we use it, who we share it with, how long we keep it, and the rights you have over it. It applies to the Evenload app and the account you create in it.</p>
+
+  <h2>3. What data we collect</h2>
+  <p>We collect:</p>
   <ul>
-    <li><strong>Account data:</strong> email address, display name</li>
-    <li><strong>Personal data:</strong> age, gender (optional, used to personalise training recommendations)</li>
-    <li><strong>Training data:</strong> exercises performed, sets, reps, weight, RPE ratings, workout dates and durations</li>
-    <li><strong>Usage data:</strong> workout streaks, training volume, exercise history, app preferences</li>
+    <li><strong>Account data:</strong> your email address and display name.</li>
+    <li><strong>Profile data:</strong> your age and gender. These are optional and are used to make your training suggestions more accurate.</li>
+    <li><strong>Training data:</strong> the exercises you do, and your sets, reps, weights, RPE ratings, and the dates and lengths of your workouts.</li>
+    <li><strong>Usage data:</strong> things that come out of your training, such as your volume totals, streaks, exercise history, and your app settings.</li>
   </ul>
-  <p>We do not collect payment information, location data, or device contacts.</p>
+  <p>We do not collect payment details, your location, or your contacts.</p>
 
-  <h2>3. How we use your data</h2>
-  <p>We use your data to:</p>
+  <h2>4. Why we use your data, and our legal basis</h2>
+  <p>EU law says we have to tell you not just what we do with your data, but the legal reason we are allowed to do it. Here is the plain version:</p>
   <ul>
-    <li>Provide and personalise the Evenload service (workout suggestions, volume tracking, recovery estimates)</li>
-    <li>Maintain your account and training history</li>
-    <li>Improve the app based on aggregated, anonymised usage patterns</li>
+    <li><strong>To give you the app and your account.</strong> Logging workouts, showing your history, keeping you signed in. Legal basis: this is needed to provide the service you asked for (performance of our contract with you).</li>
+    <li><strong>To personalise your training suggestions.</strong> Using your history, age, and gender to work out what to recommend. Legal basis: your consent, which you give when you fill these details in, and which you can take back at any time.</li>
+    <li><strong>To keep the app working and secure.</strong> Fixing faults and protecting accounts. Legal basis: our legitimate interest in running a safe, working service.</li>
+    <li><strong>To improve Evenload.</strong> We look at general patterns across users, but only in a form that no longer identifies anyone. Legal basis: our legitimate interest in making the app better.</li>
   </ul>
-  <p>We do not sell your data to third parties. We do not use your data for advertising.</p>
+  <p>We do not sell your data to anyone. We do not use it for advertising.</p>
 
-  <h2>4. How we store your data</h2>
-  <p>Your data is stored on Supabase (PostgreSQL), hosted on servers in the EU/US. Data is protected with row-level security, so only you can access your own data.</p>
-  <p>Your session token is stored in your device's secure encrypted storage (iOS Keychain). Your training cache is stored in your device's local storage, sandboxed to the app.</p>
+  <h2>5. Health and fitness data</h2>
+  <p>Some of what you log, such as your workouts, together with details like your age, can say something about your health or fitness. EU law treats this as a sensitive category that gets extra protection.</p>
+  <p>We only handle this information because you choose to give it to us and you give your explicit consent when you enter it. We use it for one thing: to run the features you came to Evenload for, such as volume tracking, recovery estimates, and suggestions. You can withdraw that consent whenever you want by deleting the data or your account.</p>
 
-  <h2>5. Your rights (GDPR)</h2>
-  <p>If you are located in the European Economic Area, you have the right to:</p>
+  <h2>6. How your suggestions are made</h2>
+  <p>Evenload's recommendations are generated automatically. The app reads your training history and applies general exercise-science rules to suggest what to train next, how many sets to do, and roughly what weight to use.</p>
+  <p>This is a form of automated profiling, but it has no legal or otherwise serious effect on you. These are suggestions you are always free to ignore, change, or override, and no meaningful decision about you is taken out of your hands.</p>
+
+  <h2>7. Who we share your data with</h2>
+  <p>We keep your data private and share it only with the companies that help us run the app, and only so they can do that job for us:</p>
   <ul>
-    <li><strong>Access</strong> the personal data we hold about you</li>
-    <li><strong>Correct</strong> inaccurate data via the Personal Settings screen</li>
-    <li><strong>Delete</strong> your account and all associated data via Account, then Delete account</li>
-    <li><strong>Export</strong> your data (feature in development)</li>
-    <li><strong>Object</strong> to processing by contacting us at [CONTACT EMAIL]</li>
+    <li><strong>Supabase</strong> hosts our database and handles sign-in. Your account and training data live there. They act as our processor under a data processing agreement and may only use the data on our instructions.</li>
+    <li><strong>Apple and Google</strong> deliver the app to your phone through their app stores. We do not hand them your training data.</li>
   </ul>
-  <p>Requests are processed within 30 days.</p>
+  <p>If the law ever requires us to disclose data, for example a valid court order, we will only give what we are legally obliged to.</p>
 
-  <h2>6. Data retention</h2>
-  <p>We retain your data for as long as your account is active. When you delete your account, all personal data is permanently deleted within 30 days. Anonymised, aggregated statistics may be retained.</p>
+  <h2>8. Where your data is stored</h2>
+  <p>We store your data on Supabase servers in Ireland, which is inside the European Union, so it stays within the EU's data protection rules and is not transferred outside the EU.</p>
+  <p>Your sign-in token is kept in your phone's secure storage (the iOS Keychain). A copy of your recent training data is cached on your phone, inside the app's own sandboxed storage, so the app works quickly.</p>
 
-  <h2>7. Children</h2>
-  <p>Evenload is not intended for users under the age of 16. We do not knowingly collect data from children.</p>
+  <h2>9. How long we keep your data</h2>
+  <p>We keep your data for as long as your account is open. When you delete your account, we permanently delete your personal data within 30 days. We may keep statistics that have been stripped of anything identifying you.</p>
 
-  <h2>8. Changes to this policy</h2>
-  <p>We will notify you of significant changes via the app. Continued use of Evenload after changes constitutes acceptance of the updated policy.</p>
+  <h2>10. How we protect your data</h2>
+  <p>Your data sits behind row-level security, which means only your own account can read your own records. Sign-in is handled over an encrypted connection, and your session token is stored in your phone's secure storage.</p>
+  <p>No system is ever completely safe, but we take reasonable steps to protect your data and we will tell you and the relevant authority if a breach ever puts your rights at serious risk, as the law requires.</p>
+
+  <h2>11. Your rights</h2>
+  <p>If you are in the European Economic Area, the law gives you the following rights over your data. You can use any of them by writing to us at [CONTACT EMAIL], and some you can do yourself in the app.</p>
+  <ul>
+    <li><strong>Access:</strong> ask for a copy of the data we hold about you.</li>
+    <li><strong>Correction:</strong> fix anything that is wrong. You can update most of it in the Personal Settings screen.</li>
+    <li><strong>Deletion:</strong> remove your account and all its data from Account, then Delete account.</li>
+    <li><strong>Portability:</strong> get your data in a portable format so you can take it elsewhere.</li>
+    <li><strong>Restriction:</strong> ask us to pause how we use your data while a question about it is sorted out.</li>
+    <li><strong>Objection:</strong> object to any use we base on our legitimate interest.</li>
+    <li><strong>Withdraw consent:</strong> where we rely on your consent, take it back at any time. This does not undo what we did lawfully before you withdrew it.</li>
+  </ul>
+  <p>We will respond within one month, as the law requires. Using these rights is free.</p>
+
+  <h2>12. Complaining to a supervisory authority</h2>
+  <p>If you think we have handled your data wrongly, please tell us first so we can put it right. You also have the right to complain to a data protection authority. In the Netherlands this is the Autoriteit Persoonsgegevens (autoriteitpersoonsgegevens.nl). If you live elsewhere in the EU, you can contact your own country's authority.</p>
+
+  <h2>13. Children</h2>
+  <p>Evenload is not meant for anyone under 16. We do not knowingly collect data from children. If you believe a child has given us their data, contact us and we will delete it.</p>
+
+  <h2>14. Changes to this policy</h2>
+  <p>We may update this policy from time to time. If a change is significant, we will tell you in the app. The date at the top shows when we last changed it.</p>
 
   <hr>
 
-  <h2>9. Contact</h2>
+  <h2>15. Contact</h2>
   <footer>
     <p>[COMPANY LEGAL NAME]</p>
     <p>[ADDRESS]</p>
     <p>[CONTACT EMAIL]</p>
+    <p>[KVK NUMBER]</p>
   </footer>
 </main>
 </body>
