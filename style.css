@@ -1,0 +1,115 @@
+/* Evenload legal pages. Tokens from the app (lib/theme.ts, lib/ThemeContext.tsx): Indigo + Lime, Sora + Manrope. */
+@font-face { font-family: Sora; font-weight: 600; font-display: swap; src: url(fonts/Sora_600SemiBold.ttf) format("truetype"); }
+@font-face { font-family: Sora; font-weight: 700; font-display: swap; src: url(fonts/Sora_700Bold.ttf) format("truetype"); }
+@font-face { font-family: Manrope; font-weight: 500; font-display: swap; src: url(fonts/Manrope_500Medium.ttf) format("truetype"); }
+@font-face { font-family: Manrope; font-weight: 700; font-display: swap; src: url(fonts/Manrope_700Bold.ttf) format("truetype"); }
+
+:root {
+  --bg: #F4F3F8;
+  --card: #FFFFFF;
+  --ink: #162238;
+  --ink-sub: #4D5C78;
+  --ink-mute: #5E6D89;
+  --line: rgba(22, 34, 56, 0.10);
+  --primary: #5A57A0;
+  --primary-fill: #43407A;
+  --primary-deep: #33314B;
+  --primary-soft: #ECEBF5;
+  --accent: #BCC72F;
+  --accent-deep: #646E0E;
+  --panel: #43407A;
+  --on-panel: #FFFFFF;
+  --on-panel-sub: rgba(255, 255, 255, 0.72);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #131221;
+    --card: #1F1E33;
+    --ink: #F2F1F8;
+    --ink-sub: #B9B7D0;
+    --ink-mute: #8E8CAB;
+    --line: rgba(255, 255, 255, 0.10);
+    --primary: #7B77D1;
+    --primary-fill: #5D59B0;
+    --primary-deep: #CBC9E6;
+    --primary-soft: #2E2D4A;
+    --accent-deep: #DBE050;
+    --panel: #2E2D4A;
+  }
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 500 17px/1.65 Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+a { color: var(--primary); text-underline-offset: 3px; }
+a:hover { color: var(--primary-fill); }
+:focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; border-radius: 6px; }
+
+/* Header: one flat indigo panel, as on the Dashboard. */
+.top { background: var(--panel); color: var(--on-panel); }
+.bar {
+  max-width: 800px; margin: 0 auto; padding: 14px 20px;
+  display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+}
+.brand {
+  display: inline-flex; align-items: center; gap: 10px;
+  color: var(--on-panel); text-decoration: none;
+  font: 700 20px/1 Sora, sans-serif; letter-spacing: -0.4px;
+}
+.top :focus-visible { outline-color: var(--accent); }
+.brand img { border-radius: 8px; }
+nav { display: flex; gap: 6px; }
+nav a {
+  color: var(--on-panel-sub); text-decoration: none;
+  font: 700 15px/1 Manrope, sans-serif;
+  padding: 11px 16px; border-radius: 999px;
+}
+nav a:hover { color: var(--on-panel); background: rgba(255, 255, 255, 0.10); }
+nav a[aria-current="page"] { color: var(--primary-deep); background: var(--on-panel); }
+@media (prefers-color-scheme: dark) {
+  nav a[aria-current="page"] { color: var(--ink); background: var(--primary-fill); }
+}
+
+main { max-width: 800px; margin: 0 auto; padding: 24px 16px 8px; }
+.card {
+  background: var(--card); border: 1px solid var(--line); border-radius: 24px;
+  padding: 36px 40px 40px;
+}
+@media (max-width: 560px) { .card { padding: 26px 20px 30px; border-radius: 20px; } }
+
+.eyebrow {
+  margin: 0 0 6px;
+  font: 700 13px/1 Manrope, sans-serif; letter-spacing: 1.2px; text-transform: uppercase;
+  color: var(--ink-mute);
+}
+h1 {
+  margin: 0 0 14px;
+  font: 700 clamp(28px, 6vw, 38px)/1.15 Sora, sans-serif; letter-spacing: -0.8px;
+}
+.updated {
+  display: inline-block; margin: 0 0 12px;
+  padding: 6px 12px; border-radius: 999px;
+  background: var(--primary-soft); color: var(--primary-deep);
+  font: 700 13.5px/1.2 Manrope, sans-serif;
+}
+h2 {
+  margin: 36px 0 8px; padding-top: 28px; border-top: 1px solid var(--line);
+  font: 600 20px/1.3 Sora, sans-serif; letter-spacing: -0.3px;
+  scroll-margin-top: 16px;
+}
+p { margin: 0 0 14px; color: var(--ink-sub); }
+strong { color: var(--ink); font-weight: 700; }
+ul { margin: 0 0 14px; padding-left: 22px; color: var(--ink-sub); }
+li { margin: 8px 0; }
+li::marker { color: var(--accent-deep); }
+address { font-style: normal; color: var(--ink); font-weight: 700; line-height: 1.8; }
+
+footer { max-width: 800px; margin: 0 auto; padding: 18px 20px 40px; text-align: center; }
+footer p { margin: 0; font-size: 14px; color: var(--ink-mute); }
+
+article h2:first-of-type { margin-top: 24px; padding-top: 0; border-top: 0; }
